@@ -9,10 +9,20 @@
 /* Begin PBXBuildFile section */
 		A78869782F00F9E100A22797 /* Defaults in Frameworks */ = {isa = PBXBuildFile; productRef = A78869772F00F9E100A22797 /* Defaults */; };
 		A788697A2F00F9E100A22797 /* DefaultsMacros in Frameworks */ = {isa = PBXBuildFile; productRef = A78869792F00F9E100A22797 /* DefaultsMacros */; };
+		A7A380F22F07F52D00BF64D9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7A380F12F07F52D00BF64D9 /* WidgetKit.framework */; };
+		A7A380F42F07F52D00BF64D9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7A380F32F07F52D00BF64D9 /* SwiftUI.framework */; };
+		A7A380FF2F07F52E00BF64D9 /* widgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A7A380EF2F07F52D00BF64D9 /* widgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A7D2F3D12F001C7700F766CC /* Kit Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A7D2F3D02F001C7700F766CC /* Kit Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		A7A380FD2F07F52E00BF64D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7D2F3C42F001C7700F766CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7A380EE2F07F52D00BF64D9;
+			remoteInfo = widgetsExtension;
+		};
 		A7D2F3D22F001C7700F766CC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A7D2F3C42F001C7700F766CC /* Project object */;
@@ -23,6 +33,17 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		A7A380E62F023CCB00BF64D9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A7A380FF2F07F52E00BF64D9 /* widgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A7D2F3E02F001C7800F766CC /* Embed Watch Content */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -37,11 +58,32 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		A7A380EF2F07F52D00BF64D9 /* widgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = widgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7A380F12F07F52D00BF64D9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A7A380F32F07F52D00BF64D9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		A7D2F3CA2F001C7700F766CC /* Kit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A7D2F3D02F001C7700F766CC /* Kit Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Kit Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A7A381002F07F52E00BF64D9 /* Exceptions for "widgets" folder in "widgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A7A380EE2F07F52D00BF64D9 /* widgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A7A380F52F07F52D00BF64D9 /* widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A7A381002F07F52E00BF64D9 /* Exceptions for "widgets" folder in "widgetsExtension" target */,
+			);
+			path = widgets;
+			sourceTree = "<group>";
+		};
 		A7D2F3D42F001C7700F766CC /* Kit Watch App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Kit Watch App";
@@ -50,6 +92,15 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A7A380EC2F07F52D00BF64D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7A380F42F07F52D00BF64D9 /* SwiftUI.framework in Frameworks */,
+				A7A380F22F07F52D00BF64D9 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A7D2F3CD2F001C7700F766CC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -62,10 +113,21 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A7A380F02F07F52D00BF64D9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A7A380F12F07F52D00BF64D9 /* WidgetKit.framework */,
+				A7A380F32F07F52D00BF64D9 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		A7D2F3C32F001C7700F766CC = {
 			isa = PBXGroup;
 			children = (
 				A7D2F3D42F001C7700F766CC /* Kit Watch App */,
+				A7A380F52F07F52D00BF64D9 /* widgets */,
+				A7A380F02F07F52D00BF64D9 /* Frameworks */,
 				A7D2F3CB2F001C7700F766CC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -75,6 +137,7 @@
 			children = (
 				A7D2F3CA2F001C7700F766CC /* Kit.app */,
 				A7D2F3D02F001C7700F766CC /* Kit Watch App.app */,
+				A7A380EF2F07F52D00BF64D9 /* widgetsExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -82,6 +145,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A7A380EE2F07F52D00BF64D9 /* widgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7A381012F07F52E00BF64D9 /* Build configuration list for PBXNativeTarget "widgetsExtension" */;
+			buildPhases = (
+				A7A380EB2F07F52D00BF64D9 /* Sources */,
+				A7A380EC2F07F52D00BF64D9 /* Frameworks */,
+				A7A380ED2F07F52D00BF64D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A7A380F52F07F52D00BF64D9 /* widgets */,
+			);
+			name = widgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = widgetsExtension;
+			productReference = A7A380EF2F07F52D00BF64D9 /* widgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		A7D2F3C92F001C7700F766CC /* Kit */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A7D2F3E12F001C7800F766CC /* Build configuration list for PBXNativeTarget "Kit" */;
@@ -108,10 +193,12 @@
 				A7D2F3CC2F001C7700F766CC /* Sources */,
 				A7D2F3CD2F001C7700F766CC /* Frameworks */,
 				A7D2F3CE2F001C7700F766CC /* Resources */,
+				A7A380E62F023CCB00BF64D9 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A7A380FE2F07F52E00BF64D9 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A7D2F3D42F001C7700F766CC /* Kit Watch App */,
@@ -135,6 +222,9 @@
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
+					A7A380EE2F07F52D00BF64D9 = {
+						CreatedOnToolsVersion = 26.2;
+					};
 					A7D2F3C92F001C7700F766CC = {
 						CreatedOnToolsVersion = 26.2;
 					};
@@ -162,11 +252,19 @@
 			targets = (
 				A7D2F3C92F001C7700F766CC /* Kit */,
 				A7D2F3CF2F001C7700F766CC /* Kit Watch App */,
+				A7A380EE2F07F52D00BF64D9 /* widgetsExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		A7A380ED2F07F52D00BF64D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A7D2F3C82F001C7700F766CC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -184,6 +282,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A7A380EB2F07F52D00BF64D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A7D2F3CC2F001C7700F766CC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -194,6 +299,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		A7A380FE2F07F52E00BF64D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7A380EE2F07F52D00BF64D9 /* widgetsExtension */;
+			targetProxy = A7A380FD2F07F52E00BF64D9 /* PBXContainerItemProxy */;
+		};
 		A7D2F3D32F001C7700F766CC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = A7D2F3CF2F001C7700F766CC /* Kit Watch App */;
@@ -202,6 +312,73 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		A7A381022F07F52E00BF64D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = widgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = widgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.Kit.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		A7A381032F07F52E00BF64D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = widgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = widgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.Kit.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
 		A7D2F3DB2F001C7800F766CC /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -336,7 +513,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.SimpleWatchConnectivity.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.Kit.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -347,7 +524,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
 		};
@@ -369,7 +546,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.SimpleWatchConnectivity.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.Kit.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -381,7 +558,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				VALIDATE_PRODUCT = YES;
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
 		};
@@ -392,8 +569,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = C2HN547N49;
 				INFOPLIST_KEY_CFBundleDisplayName = Kit;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.SimpleWatchConnectivity;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.Kit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -409,8 +587,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = C2HN547N49;
 				INFOPLIST_KEY_CFBundleDisplayName = Kit;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.SimpleWatchConnectivity;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omeriadon.Kit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -423,6 +602,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A7A381012F07F52E00BF64D9 /* Build configuration list for PBXNativeTarget "widgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7A381022F07F52E00BF64D9 /* Debug */,
+				A7A381032F07F52E00BF64D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A7D2F3C72F001C7700F766CC /* Build configuration list for PBXProject "Kit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

@@ -39,6 +39,7 @@ struct MetronomeView: View {
                         .contentTransition(.symbolEffect(.replace.magic(fallback: .upUp.byLayer), options: .nonRepeating))
                         .labelStyle(.iconOnly)
                         .foregroundStyle(metronomeHaptics ? .green : .red)
+                        .animation(.easeInOut, value: metronomeHaptics)
                 }
                 .controlSize(.extraLarge)
                 .onChange(of: metronomeHaptics) {
@@ -62,16 +63,9 @@ struct MetronomeView: View {
         }
         .sheet(isPresented: $isPlaying) {
             TabView {
-                Tab {
-                    metronomeFlashing
-                } label: {
-                    Label("Flashing", systemImage: "circle.lefthalf.filled")
-                }
-                Tab {
-                    metronomeNice
-                } label: {
-                    Label("Flashing", systemImage: "stroke.line.diagonal")
-                }
+                metronomeFlashing
+
+                metronomeNice
             }
             .navigationTitle(metronomeSpeed.description + " BPM")
             .tabViewStyle(.verticalPage)
